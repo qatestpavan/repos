@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.34301.259
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ConsoleApplication28", "ConsoleApplication28\ConsoleApplication28.vcxproj", "{FAA22D51-191E-4BD0-BB05-CD093F197566}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FAA22D51-191E-4BD0-BB05-CD093F197566}.Debug|x64.ActiveCfg = Debug|x64
+		{FAA22D51-191E-4BD0-BB05-CD093F197566}.Debug|x64.Build.0 = Debug|x64
+		{FAA22D51-191E-4BD0-BB05-CD093F197566}.Debug|x86.ActiveCfg = Debug|Win32
+		{FAA22D51-191E-4BD0-BB05-CD093F197566}.Debug|x86.Build.0 = Debug|Win32
+		{FAA22D51-191E-4BD0-BB05-CD093F197566}.Release|x64.ActiveCfg = Release|x64
+		{FAA22D51-191E-4BD0-BB05-CD093F197566}.Release|x64.Build.0 = Release|x64
+		{FAA22D51-191E-4BD0-BB05-CD093F197566}.Release|x86.ActiveCfg = Release|Win32
+		{FAA22D51-191E-4BD0-BB05-CD093F197566}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9B61A82B-103A-4C6F-BCC3-D5A78A154AD1}
+	EndGlobalSection
+EndGlobal

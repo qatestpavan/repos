@@ -1,0 +1,15 @@
+HKCR
+{
+	NoRemove CLSID
+	{
+		ForceRemove {e40bdf64-684d-407e-bae8-e3f512e0304c} = s 'CompReg Class'
+		{
+			InprocServer32 = s '%MODULE%'
+			{
+				val ThreadingModel = s 'Apartment'
+			}
+			TypeLib = s '{6bf9434a-644f-4682-ace9-4e778934361d}'
+			Version = s '1.0'
+		}
+	}
+}
